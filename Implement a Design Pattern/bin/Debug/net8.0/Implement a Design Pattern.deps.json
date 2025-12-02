@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Implement a Design Pattern/1.0.0": {
+        "runtime": {
+          "Implement a Design Pattern.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Implement a Design Pattern/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

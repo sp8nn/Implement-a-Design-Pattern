@@ -1,0 +1,14 @@
+C:\Users\bridg\source\repos\Implement a Design Pattern\bin\Debug\net8.0\Implement a Design Pattern.exe
+C:\Users\bridg\source\repos\Implement a Design Pattern\bin\Debug\net8.0\Implement a Design Pattern.deps.json
+C:\Users\bridg\source\repos\Implement a Design Pattern\bin\Debug\net8.0\Implement a Design Pattern.runtimeconfig.json
+C:\Users\bridg\source\repos\Implement a Design Pattern\bin\Debug\net8.0\Implement a Design Pattern.dll
+C:\Users\bridg\source\repos\Implement a Design Pattern\bin\Debug\net8.0\Implement a Design Pattern.pdb
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\Implement a Design Pattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\Implement a Design Pattern.AssemblyInfoInputs.cache
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\Implement a Design Pattern.AssemblyInfo.cs
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\Implement a Design Pattern.csproj.CoreCompileInputs.cache
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\Implement a Design Pattern.dll
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\refint\Implement a Design Pattern.dll
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\Implement a Design Pattern.pdb
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\Implement a Design Pattern.genruntimeconfig.cache
+C:\Users\bridg\source\repos\Implement a Design Pattern\obj\Debug\net8.0\ref\Implement a Design Pattern.dll
